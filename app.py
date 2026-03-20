@@ -83,8 +83,13 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 
 /* ── Result display ── */
 .result-box { border-radius: 16px; padding: 2rem; text-align: center; margin-top: 1rem; }
-.approved { background: #f0fdf4; border: 1.5px solid #4ade80; }
-.rejected { background: #fff1f2; border: 1.5px solid #f87171; }
+.approved { background: #f0fdf4; border: 1.5px solid #4ade80; color: #166534 !important; }
+.approved h3 { color: #166534 !important; }
+.approved p { color: #14532d !important; opacity: 0.9; }
+
+.rejected { background: #fff1f2; border: 1.5px solid #f87171; color: #991b1b !important; }
+.rejected h3 { color: #991b1b !important; }
+.rejected p { color: #7f1d1d !important; opacity: 0.9; }
 
 .footer {
     background: #1a1a2e; color: rgba(255,255,255,0.5);
