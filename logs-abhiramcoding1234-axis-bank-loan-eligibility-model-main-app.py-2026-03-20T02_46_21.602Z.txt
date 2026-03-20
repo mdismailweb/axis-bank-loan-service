@@ -1,0 +1,100 @@
+
+[     UTC     ] Logs for axisbank-loanservice.streamlit.app/
+────────────────────────────────────────────────────────────────────────────────────────
+[02:45:28] 🚀 Starting up repository: 'axis-bank-loan-eligibility-model', branch: 'main', main module: 'app.py'
+[02:45:28] 🐙 Cloning repository...
+[02:45:28] 🐙 Cloning into '/mount/src/axis-bank-loan-eligibility-model'...
+
+[02:45:28] 🐙 Cloned repository!
+[02:45:28] 🐙 Pulling code changes from Github...
+[02:45:29] 📦 Processing dependencies...
+
+──────────────────────────────────────── uv ───────────────────────────────────────────
+
+Using uv pip install.
+Using Python 3.14.3 environment at /home/adminuser/venv
+Resolved 48 packages in 642ms
+Prepared 48 packages in 2.31s
+Installed 48 packages in 103ms
+ + altair==6.0.0
+ + attrs==26.1.0
+ + blinker==1.9.0
+ + cachetools==7.0.5
+ + certifi==2026.2.25
+ + charset-normalizer==3.4.6
+ + click==8.3.1
+ + gitdb==4.0.12
+ + gitpython==3.1.46
+ + idna==3.11
+ + importlib-metadata==8.8.0
+ + jinja2==3.1.6
+ + joblib==1.5.3
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + markdown-it-py==4.0.0
+ + markupsafe==3.0.3
+ + mdurl==0.1.2
+ + narwhals==2.18.0
+ + numpy==2.4.3
+ + packaging==26.0
+ + pandas==3.0.1
+ + pillow==12.1.1
+ + protobuf==3.20.3
+ + pyarrow==23.0.1
+ + pydeck==0.9.1
+ + pygments==2.19.2
+ + pympler==1.1
+ + python-dateutil==2.9.0.post0
+ + referencing==0.37.0[2026-03-20 02:45:32.337412] 
+ + requests==2.32.5
+ + rich==14.3.3
+ + rpds-py==0.30.0
+ + scikit-learn==1.8.0
+ + scipy==1.17.1
+ + semver==3.0.4
+ + six==1.17.0
+ + smmap==5.0.3
+ + streamlit==1.19.0
+ + threadpoolctl==3.6.0
+ + toml[2026-03-20 02:45:32.338105] ==0.10.2
+ + tornado==6.5.5
+ + typing-extensions==4.15.0
+ + tzlocal==5.3.1
+ + [2026-03-20 02:45:32.338353] urllib3==2.6.3
+ + validators==0.35.0
+ + watchdog==6.0.0
+ + zipp==3.23.0
+Checking if Streamlit is installed
+Traceback (most recent call last):
+  File "/home/adminuser/venv/bin/streamlit", line 5, in <module>
+    from streamlit.web.cli import main
+  File "/home/adminuser/venv/lib/python3.14/site-packages/streamlit/__init__.py", line 55, in <module>
+    from streamlit.delta_generator import DeltaGenerator as _DeltaGenerator
+  File "/home/adminuser/venv/lib/python3.14/site-packages/streamlit/delta_generator.py", line 43, in <module>
+    from streamlit.elements.arrow_altair import ArrowAltairMixin
+  File "/home/adminuser/venv/lib/python3.14/site-packages/streamlit/elements/arrow_altair.py", line 36, in <module>
+    from altair.vegalite.v4.api import Chart
+ModuleNotFoundError: No module named 'altair.vegalite.v4'
+WARNING: Package(s) not found: streamlit-nightly
+Couldn't find Streamlit version.
+Installing rich for an improved exception logging
+Using uv pip install.
+Using Python 3.14.3 environment at /home/adminuser/venv
+Audited 1 package in 2ms
+
+────────────────────────────────────────────────────────────────────────────────────────
+
+[02:45:38] 🐍 Python dependencies were installed from /mount/src/axis-bank-loan-eligibility-model/requirements.txt using uv.
+Check if streamlit is installed
+Streamlit is already installed
+[02:45:39] 📦 Processed dependencies!
+Traceback (most recent call last):
+  File "/home/adminuser/venv/bin/streamlit", line 5, in <module>
+    from streamlit.web.cli import main
+  File "/home/adminuser/venv/lib/python3.14/site-packages/streamlit/__init__.py", line 55, in <module>
+    from streamlit.delta_generator import DeltaGenerator as _DeltaGenerator
+  File "/home/adminuser/venv/lib/python3.14/site-packages/streamlit/delta_generator.py", line 43, in <module>
+    from streamlit.elements.arrow_altair import ArrowAltairMixin
+  File "/home/adminuser/venv/lib/python3.14/site-packages/streamlit/elements/arrow_altair.py", line 36, in <module>
+    from altair.vegalite.v4.api import Chart
+ModuleNotFoundError: No module named 'altair.vegalite.v4'
